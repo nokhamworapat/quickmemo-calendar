@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 45% 98%;
+  --foreground: 224 22% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 224 22% 14%;
+  --muted: 210 24% 94%;
+  --muted-foreground: 218 10% 42%;
+  --accent: 164 62% 92%;
+  --accent-foreground: 174 56% 18%;
+  --primary: 222 59% 25%;
+  --primary-foreground: 0 0% 100%;
+  --destructive: 0 72% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 210 18% 88%;
+  --input: 210 18% 88%;
+  --ring: 174 56% 42%;
+  --radius: 0.5rem;
+}
+
+html {
+  min-height: 100%;
+  background: hsl(var(--background));
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  min-height: 100dvh;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Noto Sans Thai", "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0;
+  overscroll-behavior-y: none;
+}
+
+textarea,
+input,
+button,
+select {
+  font: inherit;
+}
+
+@media (display-mode: standalone) {
+  body {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  textarea,
+  input {
+    user-select: text;
+    -webkit-user-select: text;
+  }
+}
